@@ -25,6 +25,7 @@ export default function Home() {
 
   return (
     <Layout>
+      {/* Hero */}
       <section className="bg-gradient-to-b from-white to-slate-50">
         <Container className="grid items-center gap-10 py-14 md:grid-cols-2 md:py-20">
           <div>
@@ -48,6 +49,7 @@ export default function Home() {
         </Container>
       </section>
 
+      {/* Featured Guides */}
       <section id="guides" className="py-14 md:py-20">
         <Container>
           <SectionTitle kicker="Start here" title="Featured guides" subtitle="Short, practical walkthroughs that you can ship the same day." />
@@ -59,6 +61,7 @@ export default function Home() {
         </Container>
       </section>
 
+      {/* Newsletter / Lead Magnet */}
       <section id="newsletter" className="border-y border-slate-200 bg-white py-14 md:py-20">
         <Container className="grid items-center gap-10 md:grid-cols-2">
           <div>
@@ -82,9 +85,53 @@ export default function Home() {
         </Container>
       </section>
 
+      {/* Templates & Tools */}
+      <section id="templates" className="py-14 md:py-20">
+        <Container>
+          <SectionTitle kicker="Products" title="Templates & Tools" subtitle="Digital downloads that help you convert faster." />
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {/* DM Scripts Pack */}
+            <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+              <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-slate-100 px-3 py-1 text-sm text-slate-600"><Check className="text-sky-600" /> Downloadable</div>
+              <h3 className="text-xl font-semibold text-slate-900">DM Scripts Pack</h3>
+              <p className="mt-2 text-slate-600">12 replies, 3 follow ups, short close.</p>
+              <div className="mt-4 flex items-center justify-between">
+                <span className="text-lg font-bold text-slate-900">$19</span>
+                <SecondaryButton href="/templates/dm-scripts-pack">View</SecondaryButton>
+              </div>
+            </div>
+
+            {/* One Page Funnel */}
+            <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+              <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-slate-100 px-3 py-1 text-sm text-slate-600"><Check className="text-sky-600" /> Downloadable</div>
+              <h3 className="text-xl font-semibold text-slate-900">One page funnel</h3>
+              <p className="mt-2 text-slate-600">A simple layout with blocks that sell.</p>
+              <div className="mt-4 flex items-center justify-between">
+                <span className="text-lg font-bold text-slate-900">$29</span>
+                <SecondaryButton href="/templates/one-page-funnel">View</SecondaryButton>
+              </div>
+            </div>
+
+            {/* Pricing Calculator */}
+            <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+              <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-slate-100 px-3 py-1 text-sm text-slate-600"><Check className="text-sky-600" /> Downloadable</div>
+              <h3 className="text-xl font-semibold text-slate-900">Pricing calculator</h3>
+              <p className="mt-2 text-slate-600">Know your margin and set a smart price.</p>
+              <div className="mt-4 flex items-center justify-between">
+                <span className="text-lg font-bold text-slate-900">$15</span>
+                <SecondaryButton href="/templates/pricing-calculator">View</SecondaryButton>
+              </div>
+            </div>
+          </div>
+        </Container>
+      </section>
+
+      {/* Latest Posts */}
       <section id="latest" className="bg-slate-100/60 py-14 md:py-20">
         <Container>
           <SectionTitle kicker="Fresh" title="Latest posts" />
+        </Container>
+        <Container>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             <Card title="WhatsApp catalog vs payment link" hook="Which one is faster to ship your first orders." href="/guides/whatsapp-vs-payment-link" />
             <Card title="Best packaging supplies under $25" hook="Simple tools that make your unboxing feel premium." href="/guides/packaging-under-25" />

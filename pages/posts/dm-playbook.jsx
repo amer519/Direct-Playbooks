@@ -1,13 +1,31 @@
+import Head from "next/head";
 import Layout from "../../components/Layout";
 import { Container } from "../../components/Container";
 import { PrimaryButton, SecondaryButton } from "../../components/Buttons";
 
 export default function DMPlaybook() {
+  const title = "The No Budget Playbook to Sell Handmade via Instagram DMs and WhatsApp — Direct Playbooks";
+  const desc = "Step-by-step setup with scripts, checklists, KPIs, and a one-hour plan to take your first orders via DMs.";
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "The No Budget Playbook to Sell Handmade via Instagram DMs and WhatsApp",
+    "description": desc,
+    "dateModified": "2025-08-12"
+  };
   return (
     <Layout>
+      <Head>
+        <title>{title}</title>
+        <meta name="description" content={desc} />
+        <meta property="og:title" content={title} />
+        <meta property="og:description" content={desc} />
+        <meta property="og:type" content="article" />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      </Head>
       <section className="py-14 md:py-20">
         <Container>
-          <p className="text-sm text-slate-500">Guide</p>
+          <p className="text-sm text-slate-500">Post</p>
           <h1 className="mt-1 text-3xl font-bold text-slate-900">The No Budget Playbook to Sell Handmade via Instagram DMs and WhatsApp</h1>
           <p className="mt-3 max-w-2xl text-slate-600">Step by step with scripts, checklists, KPIs, and a one hour setup. Start today with simple links and ready to send replies.</p>
           <div className="mt-5 flex flex-wrap items-center gap-3">
